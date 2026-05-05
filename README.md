@@ -1,16 +1,57 @@
-## Hi there 👋
+# 👋 Bonjour, je suis étudiant en Réseaux & Cybersécurité
 
-<!--
-**StephNz/StephNz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Mastère Réseaux, Infrastructures & Cybersécurité
+🔐 Intérêt : Cybersécurité, SOC, sécurité des systèmes
+🎯 Objectif : devenir Administrateur Systèmes & Réseaux avec une spécialisation en cybersécurité
+📍 Recherche une alternance pour 2026
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Compétences
+
+💻 Systèmes :
+
+* Linux (Ubuntu)
+* Windows Server (bases)
+
+🌐 Réseaux :
+
+* TCP/IP
+* DNS / DHCP
+* VLAN (notions)
+
+🔐 Cybersécurité :
+
+* Analyse de logs
+* Notions SIEM (Wazuh / Splunk)
+* Supervision & détection
+
+🧰 Outils :
+
+* VirtualBox
+* Wireshark
+* Nmap
+
+---
+
+## 📂 Projets
+
+🔐 SOC Lab (en cours)
+
+* Mise en place d’un SIEM
+* Collecte et analyse de logs
+* Détection d’événements de sécurité
+
+🌐 Lab Réseau
+
+* Configuration d’un réseau local
+* Mise en place de services (DNS, DHCP)
+
+🔍 Analyse réseau
+
+* Capture de trafic avec Wireshark
+* Identification d’activités suspectes
+
+---
+
+📫 Me contacter : LinkedIn
